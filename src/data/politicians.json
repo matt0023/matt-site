@@ -67,5 +67,167 @@
       }
     ],
     "last_updated": "2026-11-09"
+  },
+  {
+    "name": "John Boozman",
+    "party": "R",
+    "state": "AR",
+    "chamber": "senate",
+    "office": "U.S. Senator, Chairman of the Senate Agriculture Committee",
+    "x_handle": "JohnBoozman",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "FEC records show about $26,000 to his campaign and leadership PAC.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Jerry Moran",
+    "party": "R",
+    "state": "KS",
+    "chamber": "senate",
+    "office": "U.S. Senator, Chairman of the Senate Veterans' Affairs Committee",
+    "x_handle": "JerryMoran",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "FEC records show about $53,700 to his campaign, joint fundraising committee, and leadership PAC.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Chuck Grassley",
+    "party": "R",
+    "state": "IA",
+    "chamber": "senate",
+    "office": "U.S. Senator, President pro tempore",
+    "x_handle": "ChuckGrassley",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "FEC records show $31,500 to his campaign and leadership PAC.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Joni Ernst",
+    "party": "R",
+    "state": "IA",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenJoniErnst",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "FEC records show $9,500 to her campaign.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Deb Fischer",
+    "party": "R",
+    "state": "NE",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenatorFischer",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "Her campaign and leadership PAC, Nebraska Sandhills PAC, received contributions from the Syngenta Corporation Employee PAC.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Cindy Hyde-Smith",
+    "party": "R",
+    "state": "MS",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenHydeSmith",
+    "reasons": [
+      {
+        "text": "Accepted contributions from the Syngenta Corporation Employee PAC. The PAC is a U.S. employee committee, FEC ID C00363945.",
+        "source": "https://www.fec.gov/data/committee/C00363945/"
+      },
+      {
+        "text": "Her campaign and leadership PAC, Conservatives Harvesting Success PAC, received contributions from the Syngenta Corporation Employee PAC.",
+        "source": "https://www.fec.gov/data/disbursements/?committee_id=C00363945"
+      },
+      {
+        "text": "Syngenta is owned by Sinochem Holdings, a company owned by the Chinese government. Fitch Ratings states that Syngenta Group is 100% indirectly owned by Sinochem Holdings via ChemChina.",
+        "source": "https://www.fitchratings.com/research/corporate-finance/fitch-affirms-syngenta-group-at-a-outlook-stable-05-11-2025"
+      },
+      {
+        "text": "Caixin reported that China finalized the merger of its two largest state chemical firms, creating Sinochem Holdings.",
+        "source": "https://www.caixinglobal.com/2021-05-10/china-finalizes-merger-of-two-largest-state-chemical-firms-creating-sinochem-holdings-101709281.html"
+      }
+    ],
+    "last_updated": "2026-12-16"
   }
 ]
