@@ -1,13 +1,13 @@
 ---
 // State outlines: CC0 "Blank US Map (states only)" by Heitordp, Wikimedia Commons.
 import paths from "../data/us-map.json";
-import { politiciansInState, STATE_CODES, stateName } from "../data/politicians";
+import { politiciansInState, STATE_CODES, stateName, statePhrase } from "../data/politicians";
 
 const counts = new Map(STATE_CODES.map((code) => [code, politiciansInState(code).length]));
 
 const labelFor = (code: (typeof STATE_CODES)[number]) => {
   const count = counts.get(code) ?? 0;
-  const name = stateName(code);
+  const name = statePhrase(code);
   if (count === 0) return `${name}, no politicians listed`;
   if (count === 1) return `${name}, 1 politician`;
   return `${name}, ${count} politicians`;
@@ -19,7 +19,7 @@ const byName = [...STATE_CODES].sort((a, b) => stateName(a).localeCompare(stateN
 <section class="atlas" data-atlas aria-labelledby="atlas-title">
   <p class="kicker">States</p>
   <h2 id="atlas-title">Choose a state</h2>
-  <p class="lede">Click a state to open the politicians listed there. Marked states have a file.</p>
+  <p class="lede">Click a state to open the politicians listed there. States in color have politicians listed.</p>
   <svg class="us-map" viewBox="0 0 959 593" aria-hidden="true">
     {
       paths.map((shape) => {

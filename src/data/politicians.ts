@@ -282,6 +282,10 @@ export function stateName(state: StateCode): string {
   return STATE_NAMES[state];
 }
 
+export function statePhrase(state: StateCode): string {
+  return state === "DC" ? "the District of Columbia" : STATE_NAMES[state];
+}
+
 export function formatDate(value: string): string {
   return new Intl.DateTimeFormat("en-US", {
     dateStyle: "long",

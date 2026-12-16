@@ -345,14 +345,11 @@ p {
 
 .state-index {
   display: flex;
+  flex-wrap: wrap;
   gap: 0.45rem;
   margin: 0;
-  padding: 0.2rem 0.15rem 0.55rem;
+  padding: 0.2rem 0 0.55rem;
   list-style: none;
-  overflow-x: auto;
-  overscroll-behavior-x: contain;
-  scrollbar-width: thin;
-  scrollbar-color: rgb(245 242 236 / 32%) transparent;
 }
 
 .state-index a {
