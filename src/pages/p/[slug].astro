@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ShareOnX from "../../components/ShareOnX.astro";
+import Flag from "../../components/Flag.astro";
 import {
   formatDate,
   getPolitician,
@@ -23,16 +24,18 @@ if (!politician) throw new Error(`No politician for slug ${slug}`);
 const title = `${politician.name} · America First list`;
 const description = politician.example
   ? `${politician.name} is a fake example entry, not a real politician.`
-  : `${politician.name}, ${politician.office} (${politician.party}-${politician.state}). Reasons cite public records.`;
+  : politician.patriot
+    ? `${politician.name} is marked as a patriot. ${politician.office} (${politician.party}-${politician.state}). Highlights cite public records.`
+    : `${politician.name}, ${politician.office} (${politician.party}-${politician.state}). Reasons cite public records.`;
 const shareText = politician.example
   ? `${politician.name} is an example entry on the America First list, not a real politician.`
   : `${politician.name} — America First list`;
 ---
 
 <BaseLayout title={title} description={description}>
-  <article class="case" data-reveal>
+  <article class:list={["case", { "is-patriot": politician.patriot }]} data-reveal>
     <header class="case-banner">
-      <p>Case file</p>
+      <p>{politician.patriot ? "Patriot" : "Case file"}</p>
       <div class="case-actions">
         <p>{politician.state} · {politician.party}</p>
         <ShareOnX text={shareText} />
@@ -44,7 +47,16 @@ const shareText = politician.example
           <p class="example-flag">Example — not a real politician</p>
         )
       }
-      <p class="kicker">Docket entry</p>
+      {
+        politician.patriot ? (
+          <p class="patriot-mark patriot-mark-profile">
+            <Flag />
+            <span>Patriot</span>
+          </p>
+        ) : (
+          <p class="kicker">Docket entry</p>
+        )
+      }
       <h1>{politician.name}</h1>
       <dl class="facts">
         <div>
@@ -90,10 +102,19 @@ const shareText = politician.example
       }
       <p class="stamp">
         {politician.reasons.length}
-        {politician.reasons.length === 1 ? " reason" : " reasons"} on file
+        {
+          politician.patriot
+            ? politician.reasons.length === 1
+              ? " highlight"
+              : " highlights"
+            : politician.reasons.length === 1
+              ? " reason"
+              : " reasons"
+        }
+        on file
       </p>
 
-      <h2>Exhibits</h2>
+      <h2>{politician.patriot ? "Record" : "Exhibits"}</h2>
       {
         politician.reasons.length === 0 ? (
           <p>No reasons recorded yet.</p>

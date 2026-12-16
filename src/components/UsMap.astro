@@ -3,14 +3,30 @@
 import paths from "../data/us-map.json";
 import { politiciansInState, STATE_CODES, stateName, statePhrase } from "../data/politicians";
 
-const counts = new Map(STATE_CODES.map((code) => [code, politiciansInState(code).length]));
+const roster = new Map(
+  STATE_CODES.map((code) => {
+    const people = politiciansInState(code);
+    return [
+      code,
+      {
+        files: people.filter((politician) => !politician.patriot).length,
+        patriots: people.filter((politician) => politician.patriot).length,
+      },
+    ] as const;
+  }),
+);
 
 const labelFor = (code: (typeof STATE_CODES)[number]) => {
-  const count = counts.get(code) ?? 0;
+  const { files, patriots } = roster.get(code) ?? { files: 0, patriots: 0 };
   const name = statePhrase(code);
-  if (count === 0) return `${name}, no politicians listed`;
-  if (count === 1) return `${name}, 1 politician`;
-  return `${name}, ${count} politicians`;
+  if (files === 0 && patriots === 0) return `${name}, no politicians listed`;
+  if (files === 0 && patriots === 1) return `${name}, 1 patriot`;
+  if (files === 0) return `${name}, ${patriots} patriots`;
+  if (patriots === 0 && files === 1) return `${name}, 1 politician`;
+  if (patriots === 0) return `${name}, ${files} politicians`;
+  const total = files + patriots;
+  const patriotLabel = patriots === 1 ? "1 patriot" : `${patriots} patriots`;
+  return `${name}, ${total} politicians, including ${patriotLabel}`;
 };
 
 const byName = [...STATE_CODES].sort((a, b) => stateName(a).localeCompare(stateName(b), "en"));
@@ -19,18 +35,20 @@ const byName = [...STATE_CODES].sort((a, b) => stateName(a).localeCompare(stateN
 <section class="atlas" data-atlas aria-labelledby="atlas-title">
   <p class="kicker">States</p>
   <h2 id="atlas-title">Choose a state</h2>
-  <p class="lede">Click a state to open the politicians listed there. States in color have politicians listed.</p>
+  <p class="lede">
+    Click a state to open the politicians listed there. Rose marks a file on the list. Blue marks a patriot.
+  </p>
   <svg class="us-map" viewBox="0 0 959 593" aria-hidden="true">
     {
       paths.map((shape) => {
         const code = shape.code as (typeof STATE_CODES)[number];
-        const count = counts.get(code) ?? 0;
+        const { files, patriots } = roster.get(code) ?? { files: 0, patriots: 0 };
         return (
           <a
             href={`/state/${code.toLowerCase()}`}
             tabindex="-1"
             data-state-shape={code}
-            class:list={{ "has-file": count > 0 }}
+            class:list={{ "has-file": files > 0, "has-patriot": patriots > 0 }}
           >
             <title>{labelFor(code)}</title>
             <path d={shape.d} />
@@ -44,14 +62,15 @@ const byName = [...STATE_CODES].sort((a, b) => stateName(a).localeCompare(stateN
   <ul class="state-index" aria-labelledby="state-index-label">
     {
       byName.map((code) => {
-        const count = counts.get(code) ?? 0;
+        const { files, patriots } = roster.get(code) ?? { files: 0, patriots: 0 };
+        const count = files + patriots;
         return (
           <li>
             <a
               href={`/state/${code.toLowerCase()}`}
               data-state-chip={code}
               aria-label={labelFor(code)}
-              class:list={{ "has-file": count > 0 }}
+              class:list={{ "has-file": files > 0, "has-patriot": patriots > 0 }}
             >
               <span aria-hidden="true">{stateName(code)}</span>
               <span class="state-code" aria-hidden="true">{code}</span>

@@ -343,6 +343,35 @@ p {
   stroke: #e7b2a8;
 }
 
+.us-map a.has-patriot path,
+.us-map a.has-patriot circle {
+  fill: rgb(215 226 242 / 36%);
+  stroke: #d7e2f2;
+}
+
+.us-map a.has-file.has-patriot path,
+.us-map a.has-file.has-patriot circle {
+  fill: rgb(231 178 168 / 36%);
+  stroke: #d7e2f2;
+  stroke-width: 2px;
+}
+
+.us-map a.has-patriot:hover path,
+.us-map a.has-patriot:hover circle,
+.us-map a.has-patriot.is-hot path,
+.us-map a.has-patriot.is-hot circle {
+  fill: #d7e2f2;
+  stroke: #d7e2f2;
+}
+
+.us-map a.has-file.has-patriot:hover path,
+.us-map a.has-file.has-patriot:hover circle,
+.us-map a.has-file.has-patriot.is-hot path,
+.us-map a.has-file.has-patriot.is-hot circle {
+  fill: #e7b2a8;
+  stroke: #d7e2f2;
+}
+
 .state-index {
   display: flex;
   flex-wrap: wrap;
@@ -394,6 +423,24 @@ p {
   background: #e7b2a8;
   border-color: #e7b2a8;
   color: #1a0d0b;
+}
+
+.state-index a.has-patriot {
+  color: var(--ink);
+  border-color: rgb(215 226 242 / 70%);
+}
+
+.state-index a.has-file.has-patriot {
+  border-color: #e7b2a8;
+  box-shadow: inset 0 0 0 1px #d7e2f2;
+}
+
+.state-index a.has-patriot:hover,
+.state-index a.has-patriot:focus-visible,
+.state-index a.has-patriot.is-hot {
+  background: #d7e2f2;
+  border-color: #d7e2f2;
+  color: #10131a;
 }
 
 .state-index a:hover .state-code,
@@ -673,6 +720,54 @@ p {
   border-color: rgb(245 242 236 / 32%);
   background: linear-gradient(180deg, rgb(245 242 236 / 7%), rgb(245 242 236 / 3%));
   box-shadow: 0 22px 50px rgb(0 0 0 / 35%);
+}
+
+.card.is-patriot article {
+  border-color: rgb(215 226 242 / 55%);
+  background:
+    linear-gradient(90deg, #8ea4c8 0 33%, #f5f2ec 33% 66%, #e7b2a8 66% 100%) top / 100% 2px no-repeat,
+    linear-gradient(180deg, rgb(215 226 242 / 12%), rgb(245 242 236 / 2%));
+}
+
+.card.is-patriot article:hover {
+  border-color: #d7e2f2;
+  background:
+    linear-gradient(90deg, #8ea4c8 0 33%, #f5f2ec 33% 66%, #e7b2a8 66% 100%) top / 100% 2px no-repeat,
+    linear-gradient(180deg, rgb(215 226 242 / 18%), rgb(245 242 236 / 4%));
+}
+
+.case.is-patriot {
+  border-top: 2px solid transparent;
+  border-image: linear-gradient(90deg, #8ea4c8 0 33%, #f5f2ec 33% 66%, #e7b2a8 66% 100%) 1;
+}
+
+.patriot-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  margin: 0 0 0.9rem;
+  color: var(--ink);
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.patriot-mark-profile {
+  margin-top: 0.2rem;
+}
+
+.flag {
+  display: block;
+  width: 1.65rem;
+  height: auto;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgb(245 242 236 / 40%);
+}
+
+.patriot-mark-profile .flag {
+  width: 2.15rem;
 }
 
 .watermark {

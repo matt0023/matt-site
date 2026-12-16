@@ -81,6 +81,7 @@ export interface Politician {
   reasons: Reason[];
   lastUpdated: string;
   example: boolean;
+  patriot: boolean;
 }
 
 export const PARTY_LABELS: Record<Party, string> = {
@@ -236,6 +237,9 @@ function validateEntry(value: unknown, index: number): Politician {
   if (value.example !== undefined && typeof value.example !== "boolean") {
     fail(`${name} example must be true or false`);
   }
+  if (value.patriot !== undefined && typeof value.patriot !== "boolean") {
+    fail(`${name} patriot must be true or false`);
+  }
   return {
     slug: slugify(name),
     name,
@@ -249,6 +253,7 @@ function validateEntry(value: unknown, index: number): Politician {
     reasons,
     lastUpdated: dateString(value.last_updated, `${name} last_updated`),
     example: value.example === true,
+    patriot: value.patriot === true,
   };
 }
 

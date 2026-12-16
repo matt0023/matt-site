@@ -4,11 +4,18 @@ import PoliticianCard from "../components/PoliticianCard.astro";
 import { politiciansInChamber } from "../data/politicians";
 
 const people = politiciansInChamber("house");
+const patriots = people.filter((politician) => politician.patriot).length;
 ---
 
 <BaseLayout
   title="The House · America First list"
-  description="House case files on the America First list. None are filed yet."
+  description={
+    people.length === 0
+      ? "House case files on the America First list. None are filed yet."
+      : patriots === people.length
+        ? `${people.length} House ${people.length === 1 ? "member is" : "members are"} marked as patriots.`
+        : "House case files on the America First list."
+  }
 >
   <section class="page-intro" data-reveal>
     <p class="kicker">Chamber · House</p>
@@ -22,7 +29,8 @@ const people = politiciansInChamber("house");
       ) : (
         <>
           <p class="lede">
-            {people.length} {people.length === 1 ? "House file" : "House files"}.
+            {people.length} {people.length === 1 ? "House member" : "House members"}
+            {patriots === people.length ? ", marked as patriots" : ""}.
           </p>
           <ul class="cards">
             {people.map((politician) => (

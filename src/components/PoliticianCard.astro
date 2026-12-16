@@ -1,5 +1,6 @@
 ---
 import { formatDate, PARTY_LABELS, type Politician } from "../data/politicians";
+import Flag from "./Flag.astro";
 
 interface Props {
   politician: Politician;
@@ -8,11 +9,18 @@ interface Props {
 const { politician } = Astro.props;
 const stateHref = `/state/${politician.state.toLowerCase()}`;
 const reasonCount = politician.reasons.length;
-const reasonLabel = reasonCount === 1 ? "1 reason on file" : `${reasonCount} reasons on file`;
+const reasonLabel = politician.patriot
+  ? reasonCount === 1
+    ? "1 highlight on file"
+    : `${reasonCount} highlights on file`
+  : reasonCount === 1
+    ? "1 reason on file"
+    : `${reasonCount} reasons on file`;
 ---
 
 <li
-  class="card"
+  class:list={["card", { "is-patriot": politician.patriot }]}
+  data-patriot={politician.patriot ? "true" : undefined}
   data-name={politician.name}
   data-party={politician.party}
   data-state={politician.state}
@@ -23,6 +31,14 @@ const reasonLabel = reasonCount === 1 ? "1 reason on file" : `${reasonCount} rea
     {
       politician.example && (
         <p class="example-flag">Example — not a real politician</p>
+      )
+    }
+    {
+      politician.patriot && (
+        <p class="patriot-mark">
+          <Flag />
+          <span>Patriot</span>
+        </p>
       )
     }
     <p class="badges">

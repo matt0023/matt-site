@@ -63,6 +63,12 @@ export function initFilters(): void {
     }
 
     let sectionPlaceholder = false;
+    for (const block of document.querySelectorAll<HTMLElement>("[data-patriot-section]")) {
+      const visiblePatriots = [...block.querySelectorAll<HTMLElement>(".card")].filter(
+        (card) => !card.hidden,
+      ).length;
+      block.hidden = visiblePatriots === 0;
+    }
     for (const section of sections) {
       const id = section.dataset.chamberSection ?? "";
       const showSection = chamberFilter === "" || chamberFilter === id;
