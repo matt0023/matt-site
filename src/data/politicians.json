@@ -181,5 +181,28 @@
       }
     ],
     "last_updated": "2026-12-16"
+  },
+  {
+    "name": "James Lankford",
+    "party": "R",
+    "state": "OK",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenatorLankford",
+    "reasons": [
+      {
+        "text": "On February 4, 2024, the Senate Appropriations Committee released the text of a national security supplemental. The committee's release says the package includes bipartisan border policy changes negotiated by Senators Chris Murphy (D-CT), Kyrsten Sinema (I-AZ), and James Lankford (R-OK), along with $20.23 billion for border operations, the new border policies, and efforts to stop fentanyl and other narcotics.",
+        "source": "https://www.appropriations.senate.gov/news/majority/murray-releases-text-of-bipartisan-national-security-supplemental"
+      },
+      {
+        "text": "On February 28, 2019, James Lankford introduced S. 632, the Lessen Impediments From Taxes for Charities Act, for himself and Senator Chris Coons (D-DE). The bill would repeal the requirement that a tax-exempt organization's unrelated business taxable income include certain employee fringe-benefit expenses, including transportation and parking. Congress.gov lists the bill as read twice and referred to the Committee on Finance.",
+        "source": "https://www.congress.gov/bill/116th-congress/senate-bill/632"
+      },
+      {
+        "text": "On April 16, 2026, James Lankford introduced S. 4323, the Ensuring Access to Lower-Cost Medicines for Seniors Act, for himself and Senator Maggie Hassan (D-NH). The bill would require Medicare Part D plans that use a formulary to include certain lower-cost generic drugs and biosimilar biological products. Congress.gov lists the bill as read twice and referred to the Committee on Finance.",
+        "source": "https://www.congress.gov/bill/119th-congress/senate-bill/4323"
+      }
+    ],
+    "last_updated": "2026-12-16"
   }
 ]
