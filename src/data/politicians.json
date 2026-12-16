@@ -262,5 +262,47 @@
       }
     ],
     "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Susan Collins",
+    "party": "R",
+    "state": "ME",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenatorCollins",
+    "reasons": [
+      {
+        "text": "On April 23, 2026, the Senate rejected a motion to waive all applicable budgetary discipline on Kennedy amendment No. 5414 to S.Con.Res. 33. The roll call states the amendment’s purpose as “To provide reconciliation instructions for the Committee on Rules and Administration and establish deficit-neutral reserve funds relating to establishing identification requirements for registration to vote in elections for Federal office, establishing photo identification requirements for voting in elections for Federal office, and election day and the counting of ballots in Federal elections,” and records the result as rejected, 48–50, with 2 not voting and a three-fifths majority required. Susan Collins (R-ME) voted nay.",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00096.htm"
+      },
+      {
+        "text": "On June 4, 2026, the Senate rejected a motion to waive all applicable budgetary discipline on Graham amendment No. 5779 to S. 2. The roll call states the amendment’s purpose as “To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification, and for other purposes,” and records the result as rejected, 48–50, with 2 not voting and a three-fifths majority required. Susan Collins (R-ME) voted nay.",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00144.htm"
+      }
+    ],
+    "last_updated": "2026-12-16"
+  },
+  {
+    "name": "Thom Tillis",
+    "party": "R",
+    "state": "NC",
+    "chamber": "senate",
+    "office": "U.S. Senator",
+    "x_handle": "SenThomTillis",
+    "reasons": [
+      {
+        "text": "On April 23, 2026, the Senate rejected a motion to waive all applicable budgetary discipline on Kennedy amendment No. 5414 to S.Con.Res. 33. The roll call states the amendment’s purpose as “To provide reconciliation instructions for the Committee on Rules and Administration and establish deficit-neutral reserve funds relating to establishing identification requirements for registration to vote in elections for Federal office, establishing photo identification requirements for voting in elections for Federal office, and election day and the counting of ballots in Federal elections,” and records the result as rejected, 48–50, with 2 not voting and a three-fifths majority required. Thom Tillis (R-NC) voted nay.",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00096.htm"
+      },
+      {
+        "text": "On June 4, 2026, the Senate rejected a motion to waive all applicable budgetary discipline on Graham amendment No. 5779 to S. 2. The roll call states the amendment’s purpose as “To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification, and for other purposes,” and records the result as rejected, 48–50, with 2 not voting and a three-fifths majority required. Thom Tillis (R-NC) voted nay.",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00144.htm"
+      },
+      {
+        "text": "On June 5, 2026, the Senate rejected a motion to waive all budgetary discipline on Lee amendment No. 5804 to S. 2. The roll call states the amendment’s purpose as “To ensure only citizens are registered to vote in elections for Federal office, and to require voters to provide photo identification,” and records the result as rejected, 50–49, with 1 not voting and a three-fifths majority required. Thom Tillis (R-NC) voted nay.",
+        "source": "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00151.htm"
+      }
+    ],
+    "last_updated": "2026-12-16"
   }
 ]
