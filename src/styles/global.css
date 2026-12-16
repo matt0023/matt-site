@@ -697,7 +697,7 @@ p {
 
 .facts {
   display: grid;
-  grid-template-columns: max-content max-content max-content minmax(12.5rem, 1.5fr) max-content;
+  grid-template-columns: auto auto auto minmax(0, 1fr) max-content;
   column-gap: 1.35rem;
   margin: 2rem 0 1.5rem;
   padding: 0;
@@ -732,6 +732,9 @@ p {
   margin: 0.3rem 0 0;
   font-size: 1.05rem;
   letter-spacing: -0.02em;
+}
+
+.facts time {
   white-space: nowrap;
 }
 
@@ -826,12 +829,8 @@ blockquote.twitter-tweet {
   transform: none;
 }
 
-.card[data-reveal]:nth-child(2) {
-  transition-delay: 0.06s;
-}
-
-.card[data-reveal]:nth-child(3) {
-  transition-delay: 0.12s;
+[data-reveal].is-shown {
+  transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
