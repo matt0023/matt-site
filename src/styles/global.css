@@ -280,6 +280,134 @@ p {
   padding-top: 4.5rem;
 }
 
+.atlas {
+  margin: 0 0 2.75rem;
+  padding-top: 2.5rem;
+}
+
+.atlas h2 {
+  font-size: clamp(1.75rem, 3vw, 2.4rem);
+}
+
+.atlas .lede {
+  max-width: 38rem;
+  margin-top: 0.75rem;
+  margin-bottom: 1.35rem;
+  font-size: 1.05rem;
+}
+
+.atlas .filter-label {
+  margin-top: 1.35rem;
+}
+
+.us-map {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.us-map a {
+  cursor: pointer;
+  outline: none;
+}
+
+.us-map path,
+.us-map circle {
+  fill: rgb(245 242 236 / 7%);
+  stroke: rgb(245 242 236 / 42%);
+  stroke-width: 1px;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  transition: fill 0.2s var(--ease), stroke 0.2s var(--ease);
+}
+
+.us-map a.has-file path,
+.us-map a.has-file circle {
+  fill: rgb(231 178 168 / 36%);
+  stroke: rgb(231 178 168 / 85%);
+}
+
+.us-map a:hover path,
+.us-map a:hover circle,
+.us-map a.is-hot path,
+.us-map a.is-hot circle {
+  fill: var(--ink);
+  stroke: var(--ink);
+}
+
+.us-map a.has-file:hover path,
+.us-map a.has-file:hover circle,
+.us-map a.has-file.is-hot path,
+.us-map a.has-file.is-hot circle {
+  fill: #e7b2a8;
+  stroke: #e7b2a8;
+}
+
+.state-index {
+  display: flex;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0.2rem 0.15rem 0.55rem;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgb(245 242 236 / 32%) transparent;
+}
+
+.state-index a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.85rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.state-index a.has-file {
+  color: var(--ink);
+  border-color: rgb(231 178 168 / 55%);
+}
+
+.state-index .state-code,
+.state-index .state-count {
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  color: var(--faint);
+}
+
+.state-index a:hover,
+.state-index a:focus-visible,
+.state-index a.is-hot {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--bg);
+}
+
+.state-index a.has-file:hover,
+.state-index a.has-file:focus-visible,
+.state-index a.has-file.is-hot {
+  background: #e7b2a8;
+  border-color: #e7b2a8;
+  color: #1a0d0b;
+}
+
+.state-index a:hover .state-code,
+.state-index a:hover .state-count,
+.state-index a:focus-visible .state-code,
+.state-index a:focus-visible .state-count,
+.state-index a.is-hot .state-code,
+.state-index a.is-hot .state-count {
+  color: inherit;
+}
+
 .filters {
   display: flex;
   flex-direction: column;

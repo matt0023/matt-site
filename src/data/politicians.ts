@@ -61,6 +61,8 @@ export type Party = (typeof PARTIES)[number];
 export type Chamber = (typeof CHAMBERS)[number];
 export type StateCode = keyof typeof STATE_NAMES;
 
+export const STATE_CODES = Object.keys(STATE_NAMES) as StateCode[];
+
 export interface Reason {
   text: string;
   source: string;

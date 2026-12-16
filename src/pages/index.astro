@@ -2,6 +2,7 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PoliticianCard from "../components/PoliticianCard.astro";
 import ShareOnX from "../components/ShareOnX.astro";
+import UsMap from "../components/UsMap.astro";
 import {
   CHAMBERS,
   CHAMBER_LABELS,
@@ -47,6 +48,7 @@ const count = (party?: Party, state?: StateCode, chamber?: Chamber) =>
   </section>
 
   <div class="sheet" data-reveal>
+    <UsMap />
     <form id="filters" class="filters" action="/" method="get">
       <fieldset>
         <legend>Chamber</legend>
