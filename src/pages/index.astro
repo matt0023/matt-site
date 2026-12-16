@@ -36,7 +36,7 @@ const count = (party?: Party, state?: StateCode, chamber?: Chamber) =>
 
 <BaseLayout
   title="America First list"
-  description="A filterable public-record list of U.S. politicians who do not support America First policies. The Senate is listed first. Criteria coming soon."
+  description="A public record of U.S. politicians. Patriots are marked. The Senate docket is listed with them. Criteria coming soon."
 >
   <section class="hero" data-reveal>
     <div class="stars" aria-hidden="true"></div>
@@ -44,7 +44,7 @@ const count = (party?: Party, state?: StateCode, chamber?: Chamber) =>
       <p class="kicker">Public record · Senate first</p>
       <h1>America<br />First</h1>
       <p class="lede">
-        A filterable list of U.S. politicians who do not support America First policies. The Senate is the open docket. The House is next. Criteria coming soon.
+        A public record of U.S. politicians. Patriots are marked. The Senate docket is the rest of the list. Criteria coming soon.
       </p>
     </div>
   </section>
@@ -124,7 +124,7 @@ const count = (party?: Party, state?: StateCode, chamber?: Chamber) =>
 
     <div class="toolbar">
       <p id="count" aria-live="polite">Showing {total} of {total}</p>
-      <ShareOnX text="US politicians who don't support America First policies" />
+      <ShareOnX text="America First public record. Patriots are marked." />
     </div>
     <div id="empty" class="empty-file" hidden>
       <p class="stamp">No match</p>
@@ -134,7 +134,7 @@ const count = (party?: Party, state?: StateCode, chamber?: Chamber) =>
 
     {
       patriots.length > 0 && (
-        <section class="patriots" data-patriot-section>
+        <section id="patriots" class="patriots" data-patriot-section>
           <div class="chamber-head">
             <h2>Patriots</h2>
           </div>

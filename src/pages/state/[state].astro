@@ -18,16 +18,18 @@ const people = politiciansInState(state);
 const name = stateName(state);
 const phrase = statePhrase(state);
 const empty = people.length === 0;
+const listedLabel =
+  people.length === 1
+    ? `1 politician listed in ${phrase}.`
+    : `${people.length} politicians listed in ${phrase}.`;
 ---
 
 <BaseLayout
   title={`${name} · America First list`}
-  description={empty
-    ? `No politicians from ${phrase} are listed yet.`
-    : `Case files for ${name} on the America First list.`}
+  description={empty ? `No politicians from ${phrase} are listed yet.` : listedLabel}
 >
   <section class="page-intro" data-reveal>
-    <p class="kicker">State file · {code}</p>
+    <p class="kicker">State · {code}</p>
     <h1>{name}</h1>
     {
       empty ? (
@@ -36,9 +38,7 @@ const empty = people.length === 0;
           <h2>No politicians from {phrase} are listed yet.</h2>
         </div>
       ) : (
-        <p class="lede">
-          {people.length} {people.length === 1 ? "case file" : "case files"} in {phrase}.
-        </p>
+        <p class="lede">{listedLabel}</p>
       )
     }
     <p><a href="/">Back to the full list</a></p>

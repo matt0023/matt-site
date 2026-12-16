@@ -65,6 +65,7 @@
 html {
   font-size: 100%;
   background: var(--bg);
+  scroll-padding-top: 6.5rem;
 }
 
 body {
@@ -122,6 +123,16 @@ a:hover {
 .shell {
   width: min(100% - 2rem, var(--measure));
   margin-inline: auto;
+}
+
+.patriots,
+#chamber-senate,
+#chamber-house,
+.page-intro,
+.atlas,
+.case,
+.chamber-head {
+  scroll-margin-top: 6.5rem;
 }
 
 .site-header {

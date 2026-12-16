@@ -8,13 +8,13 @@ const people = politiciansInChamber("senate");
 
 <BaseLayout
   title="The Senate · America First list"
-  description="Senate case files on the America First list."
+  description="Senators listed on the America First list. Patriots are marked."
 >
   <section class="page-intro" data-reveal>
     <p class="kicker">Chamber · Senate</p>
     <h1>The Senate</h1>
     <p class="lede">
-      {people.length} {people.length === 1 ? "Senate file" : "Senate files"}. The House docket comes next.
+      {people.length} {people.length === 1 ? "senator listed" : "senators listed"}.
     </p>
     <p><a href="/">Back to the full list</a></p>
     {

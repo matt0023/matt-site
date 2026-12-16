@@ -30,6 +30,13 @@ const description = politician.example
 const shareText = politician.example
   ? `${politician.name} is an example entry on the America First list, not a real politician.`
   : `${politician.name} — America First list`;
+const recordLabel = politician.patriot
+  ? politician.reasons.length === 1
+    ? "1 highlight on file"
+    : `${politician.reasons.length} highlights on file`
+  : politician.reasons.length === 1
+    ? "1 reason on file"
+    : `${politician.reasons.length} reasons on file`;
 ---
 
 <BaseLayout title={title} description={description}>
@@ -100,19 +107,7 @@ const shareText = politician.example
           </p>
         )
       }
-      <p class="stamp">
-        {politician.reasons.length}
-        {
-          politician.patriot
-            ? politician.reasons.length === 1
-              ? " highlight"
-              : " highlights"
-            : politician.reasons.length === 1
-              ? " reason"
-              : " reasons"
-        }
-        on file
-      </p>
+      <p class="stamp">{recordLabel}</p>
 
       <h2>{politician.patriot ? "Record" : "Exhibits"}</h2>
       {
